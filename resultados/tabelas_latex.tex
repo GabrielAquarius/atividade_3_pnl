@@ -1,0 +1,106 @@
+% Tabelas geradas automaticamente por main.py — 3º Projeto de PNL (UFC)
+% Requer no preâmbulo: \usepackage{booktabs}
+
+\begin{table}[htbp]
+\centering
+\caption{Resultados numéricos comparativos para o problema TP\_6.}
+\label{tab:tp_6}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrrrr}
+\toprule
+Ponto & Método & $k_{\mathrm{ext}}$ & $\mathrm{it}_{\mathrm{int}}$ & $f(x^*)$ & $r(x^*)$ & $\|\nabla_x \mathcal{L}\|$ & $\kappa_{\mathrm{final}}$ & Conv. \\
+\midrule
+xA & Penalidade ($\gamma=$2) & 19 & 51 & 0.999990 & 5.72e-06 & 2.93e-11 & 1.00e+00 & Sim \\
+xA & Penalidade ($\gamma=$10) & 7 & 18 & 0.999998 & 1.50e-06 & 1.38e-10 & 1.00e+00 & Sim \\
+xA & Penalidade ($\gamma=$50) & 5 & 19 & 1.000000 & 2.40e-07 & 1.05e-09 & 1.00e+00 & Sim \\
+xA & Lagrangeano Aumentado & 7 & 20 & 0.999997 & 1.58e-06 & 2.35e-08 & 1.05e+00 & Sim \\
+xA & SciPy SLSQP & 2 & 2 & 1.000000 & 8.88e-16 & 2.22e-16 & --- & Sim \\
+xA & SciPy trust-constr & 4 & 4 & 1.000000 & 4.44e-16 & 6.28e-16 & --- & Sim \\
+xB & Penalidade ($\gamma=$2) & 19 & 51 & 0.999990 & 5.72e-06 & 2.93e-11 & 1.00e+00 & Sim \\
+xB & Penalidade ($\gamma=$10) & 7 & 18 & 0.999998 & 1.50e-06 & 1.38e-10 & 1.00e+00 & Sim \\
+xB & Penalidade ($\gamma=$50) & 5 & 19 & 1.000000 & 2.40e-07 & 1.05e-09 & 1.00e+00 & Sim \\
+xB & Lagrangeano Aumentado & 6 & 17 & 0.999994 & 3.19e-06 & 7.04e-08 & 1.05e+00 & Sim \\
+xB & SciPy SLSQP & 2 & 2 & 1.000000 & 0.00e+00 & 3.14e-16 & --- & Sim \\
+xB & SciPy trust-constr & 3 & 3 & 1.000000 & 4.44e-16 & 6.28e-16 & --- & Sim \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Resultados numéricos comparativos para o problema TP\_9.}
+\label{tab:tp_9}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrrrr}
+\toprule
+Ponto & Método & $k_{\mathrm{ext}}$ & $\mathrm{it}_{\mathrm{int}}$ & $f(x^*)$ & $r(x^*)$ & $\|\nabla_x \mathcal{L}\|$ & $\kappa_{\mathrm{final}}$ & Conv. \\
+\midrule
+xA & Penalidade ($\gamma=$2) & 15 & 140 & 0.045729 & 8.18e-06 & 4.81e-11 & 1.99e+00 & Sim \\
+xA & Penalidade ($\gamma=$10) & 6 & 96 & 0.045731 & 1.47e-06 & 3.96e-08 & 2.01e+00 & Sim \\
+xA & Penalidade ($\gamma=$50) & 4 & 92 & 0.045731 & 1.18e-06 & 3.29e-08 & 2.02e+00 & Sim \\
+xA & Lagrangeano Aumentado & 10 & 104 & 0.045730 & 7.89e-06 & 1.02e-08 & 2.00e+00 & Sim \\
+xA & SciPy SLSQP & 37 & 37 & 0.045731 & 0.00e+00 & 1.14e-16 & --- & Sim \\
+xA & SciPy trust-constr & 40 & 40 & 0.045787 & 0.00e+00 & 5.54e-11 & --- & Sim \\
+xB & Penalidade ($\gamma=$2) & 15 & 124 & 0.045729 & 8.18e-06 & 4.81e-11 & 1.99e+00 & Sim \\
+xB & Penalidade ($\gamma=$10) & 6 & 80 & 0.045731 & 1.47e-06 & 3.96e-08 & 2.01e+00 & Sim \\
+xB & Penalidade ($\gamma=$50) & 4 & 76 & 0.045731 & 1.18e-06 & 3.29e-08 & 2.02e+00 & Sim \\
+xB & Lagrangeano Aumentado & 10 & 90 & 0.045730 & 7.89e-06 & 1.02e-08 & 2.00e+00 & Sim \\
+xB & SciPy SLSQP & 24 & 24 & 0.045731 & 2.22e-16 & 6.21e-17 & --- & Sim \\
+xB & SciPy trust-constr & 21 & 21 & 0.045787 & 0.00e+00 & 5.50e-11 & --- & Sim \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Resultados numéricos comparativos para o problema TP\_11.}
+\label{tab:tp_11}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrrrr}
+\toprule
+Ponto & Método & $k_{\mathrm{ext}}$ & $\mathrm{it}_{\mathrm{int}}$ & $f(x^*)$ & $r(x^*)$ & $\|\nabla_x \mathcal{L}\|$ & $\kappa_{\mathrm{final}}$ & Conv. \\
+\midrule
+xA & Penalidade ($\gamma=$2) & 19 & 156 & 1.218823 & 8.71e-06 & 7.00e-10 & 1.55e+05 & Sim \\
+xA & Penalidade ($\gamma=$10) & 7 & 56 & 1.218838 & 2.28e-06 & 5.61e-10 & 5.91e+05 & Sim \\
+xA & Penalidade ($\gamma=$50) & 5 & 45 & 1.218842 & 3.65e-07 & 9.33e-09 & 3.69e+06 & Sim \\
+xA & Lagrangeano Aumentado & 7 & 50 & 1.218838 & 2.04e-06 & 2.63e-10 & 6.38e+01 & Sim \\
+xA & SciPy SLSQP & 9 & 9 & 1.218843 & 0.00e+00 & 8.08e-07 & --- & Sim \\
+xA & SciPy trust-constr & 23 & 23 & 1.218844 & 0.00e+00 & 3.36e-11 & --- & Sim \\
+xB & Penalidade ($\gamma=$2) & 19 & 154 & 1.218823 & 8.71e-06 & 7.00e-10 & 1.55e+05 & Sim \\
+xB & Penalidade ($\gamma=$10) & 7 & 54 & 1.218838 & 2.28e-06 & 2.38e-10 & 5.91e+05 & Sim \\
+xB & Penalidade ($\gamma=$50) & 5 & 43 & 1.218842 & 3.65e-07 & 1.48e-09 & 3.69e+06 & Sim \\
+xB & Lagrangeano Aumentado & 7 & 48 & 1.218838 & 2.04e-06 & 2.63e-10 & 6.38e+01 & Sim \\
+xB & SciPy SLSQP & 10 & 10 & 1.218843 & 0.00e+00 & 7.94e-09 & --- & Sim \\
+xB & SciPy trust-constr & 26 & 26 & 1.218844 & 0.00e+00 & 3.36e-11 & --- & Sim \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Resultados numéricos comparativos para o problema TP\_16.}
+\label{tab:tp_16}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrrrr}
+\toprule
+Ponto & Método & $k_{\mathrm{ext}}$ & $\mathrm{it}_{\mathrm{int}}$ & $f(x^*)$ & $r(x^*)$ & $\|\nabla_x \mathcal{L}\|$ & $\kappa_{\mathrm{final}}$ & Conv. \\
+\midrule
+xA & Penalidade ($\gamma=$2) & 15 & 244 & 0.060186 & 6.59e-06 & 3.75e-08 & 3.04e+05 & Sim \\
+xA & Penalidade ($\gamma=$10) & 6 & 95 & 0.060187 & 1.08e-06 & 2.72e-09 & 1.86e+06 & Sim \\
+xA & Penalidade ($\gamma=$50) & 4 & 98 & 0.060187 & 8.64e-07 & 1.26e-07 & 2.32e+06 & Sim \\
+xA & Lagrangeano Aumentado & 6 & 94 & 0.060187 & 1.99e-06 & 9.50e-09 & 1.35e+02 & Sim \\
+xA & SciPy SLSQP & 19 & 19 & 0.060187 & 0.00e+00 & 2.43e-07 & --- & Sim \\
+xA & SciPy trust-constr & 21 & 21 & 0.060187 & 0.00e+00 & 9.59e-11 & --- & Sim \\
+xB & Penalidade ($\gamma=$2) & 15 & 243 & 0.060186 & 6.59e-06 & 3.75e-08 & 3.04e+05 & Sim \\
+xB & Penalidade ($\gamma=$10) & 6 & 91 & 0.060187 & 1.08e-06 & 7.73e-09 & 1.86e+06 & Sim \\
+xB & Penalidade ($\gamma=$50) & 4 & 94 & 0.060187 & 8.64e-07 & 6.14e-09 & 2.32e+06 & Sim \\
+xB & Lagrangeano Aumentado & 6 & 93 & 0.060187 & 1.99e-06 & 9.50e-09 & 1.35e+02 & Sim \\
+xB & SciPy SLSQP & 19 & 19 & 0.060187 & 0.00e+00 & 1.08e-06 & --- & Sim \\
+xB & SciPy trust-constr & 24 & 24 & 0.060187 & 0.00e+00 & 9.59e-11 & --- & Sim \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
